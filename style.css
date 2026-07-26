@@ -1,6 +1,4 @@
-/* style.css */
 
-/* DESIGN SYSTEM & CSS VARIABLES */
 :root {
   --bg-dark: #0b0f19;
   --bg-card: #151d2a;
@@ -22,7 +20,7 @@
   --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-/* GLOBAL RESET */
+
 * {
   margin: 0;
   padding: 0;
@@ -206,7 +204,7 @@ ul {
   color: var(--text-main);
 }
 
-/* HERO SECTION */
+
 .hero {
   min-height: 100vh;
   display: flex;
@@ -344,7 +342,7 @@ ul {
   color: var(--accent-cyan);
 }
 
-/* SERVICES SECTION */
+
 .services-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -384,7 +382,6 @@ ul {
   font-size: 0.9rem;
 }
 
-/* PORTFOLIO SECTION & TABS */
 .portfolio-filter-tabs {
   display: flex;
   justify-content: center;
@@ -564,7 +561,6 @@ ul {
   background: rgba(255, 255, 255, 0.15);
 }
 
-/* SKILLS SECTION */
 .skills-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
@@ -829,7 +825,6 @@ ul {
   background: rgba(255, 255, 255, 0.05);
 }
 
-/* FOOTER */
 footer {
   text-align: center;
   padding: 2rem 0;
@@ -954,6 +949,3 @@ footer {
     padding: 2rem 1.5rem;
   }
 }
-
-
-
