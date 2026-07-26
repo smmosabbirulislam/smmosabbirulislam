@@ -1,5 +1,3 @@
-// script.js
-
 document.addEventListener('DOMContentLoaded', () => {
   
   // 1. MOBILE MENU TOGGLE
@@ -97,18 +95,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // 5. CONTACT FORM SUBMISSION
-  const contactForm = document.getElementById('portfolio-form');
-  if (contactForm) {
-    contactForm.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const name = document.getElementById('name').value;
-      alert(`Thank you ${name}, S M Mosabbirul Islam has received your message!`);
-      contactForm.reset();
-    });
-  }
-
-  // 6. DYNAMIC PROJECT MODAL
+  // 5. DYNAMIC PROJECT MODAL
   const projectsData = {
     1: {
       title: "Cinematic Commercial Reel",
@@ -189,5 +176,6 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 });
+
 
 
