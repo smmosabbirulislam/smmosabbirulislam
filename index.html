@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>S M Mosabbirul Islam | Software Engineer & Video Editor</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="container nav-container">
+      <div class="logo">
+        <a href="#home">MOSABBIRUL ISLAM</span></a>
+      </div>
+      <div class="menu-toggle" id="mobile-menu" aria-label="Toggle Navigation">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-item">Home</a></li>
+        <li><a href="#services" class="nav-item">Services</a></li>
+        <li><a href="#portfolio" class="nav-item">Portfolio</a></li>
+        <li><a href="#skills" class="nav-item">Skills</a></li>
+        <li><a href="#about" class="nav-item">About Me</a></li>
+        <li><a href="#contact" class="nav-item">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="greeting-badge"><i class="fa-solid fa-code"></i> Welcome to my Portfolio</span>
+        <h1>Hi, I am <br><span class="gradient-text">S M Mosabbirul Islam</span></h1>
+        
+        <h3 class="typewriter-text">I am a <span id="typewriter"></span><span class="cursor">&nbsp;</span></h3>
+        
+        <p>
+          Software Engineering student at Daffodil International University (DIU). I build scalable web apps, cross-platform mobile interfaces, immersive games, and produce cinematic video edits with a focus on creativity, performance, and user experience.
+        </p>
+
+        <div class="btn-group">
+          <a href="#contact" class="btn btn-primary"><i class="fa-solid fa-paper-plane"></i> Hire Me</a>
+          <a href="#portfolio" class="btn btn-secondary"><i class="fa-solid fa-layer-group"></i> View Portfolio</a>
+          <a href="#" class="btn btn-outline" download><i class="fa-solid fa-download"></i> Download CV</a>
+        </div>
+      </div>
+
+      <div class="hero-image-container">
+        <div class="gradient-circle-bg">
+          <img src="my-photo.jpg" alt="S M Mosabbirul Islam Portrait" onerror="this.src='https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?fit=crop&w=600&h=600'">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="tech-banner">
+    <div class="container banner-items">
+      <span class="banner-item"><i class="fa-brands fa-html5"></i> HTML5</span>
+      <span class="banner-item"><i class="fa-brands fa-css3-alt"></i> CSS3</span>
+      <span class="banner-item"><i class="fa-brands fa-js"></i> JAVASCRIPT</span>
+      <span class="banner-item"><i class="fa-brands fa-react"></i> REACT</span>
+      <span class="banner-item"><i class="fa-solid fa-mobile-screen"></i> FLUTTER</span>
+      <span class="banner-item"><i class="fa-solid fa-gamepad"></i> UNITY / C#</span>
+      <span class="banner-item"><i class="fa-solid fa-video"></i> PREMIERE PRO</span>
+      <span class="banner-item"><i class="fa-solid fa-layer-group"></i> AFTER EFFECTS</span>
+    </div>
+  </div>
+
+  <section id="services" class="section">
+    <div class="container">
+      <h2 class="section-title">Services I Offer</h2>
+      <p class="section-subtitle">High-quality digital solutions tailored for modern web, mobile, software, and creative media.</p>
+      
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-code"></i></div>
+          <h3>Website Building</h3>
+          <p>Modern, responsive, and high-speed websites crafted using clean HTML, CSS, JavaScript, and React with optimized performance &amp; SEO.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+          <h3>Mobile App Development</h3>
+          <p>Cross-platform iOS and Android mobile applications built using Flutter &amp; Dart with fluid UI layouts and reactive architectures.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-gamepad"></i></div>
+          <h3>Game Development</h3>
+          <p>Interactive 2D &amp; 3D game mechanics, level logic, and user controls engineered using modern game engines and C# programming.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-film"></i></div>
+          <h3>Professional Video Editing</h3>
+          <p>Cinematic cuts, audio sync, sound design, color grading (LUTs), and dynamic pacing using Adobe Premiere Pro for high-impact content.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+          <h3>Graphics &amp; Motion Design</h3>
+          <p>Vibrant promo teasers, kinetic typography, lower thirds, logos, and UI/UX banners designed in After Effects &amp; Photoshop.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="portfolio" class="section">
+    <div class="container">
+      <h2 class="section-title">Portfolio &amp; Projects</h2>
+      <p class="section-subtitle">A showcase of my software engineering, mobile development, and creative video edits.</p>
+
+      <div class="portfolio-filter-tabs">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web Development</button>
+        <button class="filter-btn" data-filter="mobile">Mobile Apps</button>
+        <button class="filter-btn" data-filter="graphics">Video &amp; Graphics</button>
+      </div>
+
+      <div class="portfolio-grid">
+        <div class="project-card" data-category="graphics">
+          <div class="project-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?fit=crop&w=800&q=80" alt="Cinematic Commercial Reel">
+            <div class="project-overlay">
+              <a href="#portfolio" class="overlay-btn view-details" data-project="1"><i class="fa-solid fa-eye"></i> View Details</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-category">Video &amp; Graphics</span>
+            <h3>Cinematic Commercial Reel</h3>
+            <p>Advanced color grading, audio synchronization, dynamic seamless transitions, and visual FX for modern brand storytelling.</p>
+            <div class="tag-container">
+              <span class="tag">Premiere Pro</span>
+              <span class="tag">After Effects</span>
+            </div>
+            <div class="card-action-links">
+              <a href="#portfolio" class="card-btn view-details" data-project="1"><i class="fa-solid fa-info-circle"></i> Details</a>
+              <a href="https://www.youtube.com/@smtechnicalbd" target="_blank" class="card-btn secondary"><i class="fa-solid fa-play"></i> Watch Video</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="web">
+          <div class="project-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?fit=crop&w=800&q=80" alt="SaaS Web Dashboard">
+            <div class="project-overlay">
+              <a href="#portfolio" class="overlay-btn view-details" data-project="2"><i class="fa-solid fa-eye"></i> View Details</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-category">Web Development</span>
+            <h3>SaaS Analytics Dashboard</h3>
+            <p>Full-stack interactive web application dashboard featuring dark theme aesthetic, dynamic chart analytics, and user control.</p>
+            <div class="tag-container">
+              <span class="tag">React</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">CSS Grid</span>
+            </div>
+            <div class="card-action-links">
+              <a href="#portfolio" class="card-btn view-details" data-project="2"><i class="fa-solid fa-info-circle"></i> Details</a>
+              <a href="https://github.com" target="_blank" class="card-btn secondary"><i class="fa-brands fa-github"></i> Source Code</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="mobile">
+          <div class="project-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?fit=crop&w=800&q=80" alt="Cross-Platform Mobile App">
+            <div class="project-overlay">
+              <a href="#portfolio" class="overlay-btn view-details" data-project="3"><i class="fa-solid fa-eye"></i> View Details</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-category">Mobile Apps</span>
+            <h3>Fitness &amp; Task Tracker App</h3>
+            <p>Cross-platform mobile application engineered with Flutter, featuring state management, habit tracking, and responsive UI screens.</p>
+            <div class="tag-container">
+              <span class="tag">Flutter</span>
+              <span class="tag">Dart</span>
+              <span class="tag">Firebase</span>
+            </div>
+            <div class="card-action-links">
+              <a href="#portfolio" class="card-btn view-details" data-project="3"><i class="fa-solid fa-info-circle"></i> Details</a>
+              <a href="https://github.com" target="_blank" class="card-btn secondary"><i class="fa-brands fa-github"></i> Source Code</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="graphics">
+          <div class="project-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?fit=crop&w=800&q=80" alt="Travel Vlog Cinematic Edit">
+            <div class="project-overlay">
+              <a href="#portfolio" class="overlay-btn view-details" data-project="4"><i class="fa-solid fa-eye"></i> View Details</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-category">Video &amp; Graphics</span>
+            <h3>Travel Vlog Cinematic Edit</h3>
+            <p>Rhythmic video editing with custom soundscapes, cinematic LUTs, and animated lower thirds created for YouTube channels.</p>
+            <div class="tag-container">
+              <span class="tag">Premiere Pro</span>
+              <span class="tag">Sound Design</span>
+            </div>
+            <div class="card-action-links">
+              <a href="#portfolio" class="card-btn view-details" data-project="4"><i class="fa-solid fa-info-circle"></i> Details</a>
+              <a href="https://www.youtube.com/@smtechnicalbd" target="_blank" class="card-btn secondary"><i class="fa-solid fa-play"></i> Watch Video</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="web">
+          <div class="project-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?fit=crop&w=800&q=80" alt="E-Commerce Web Portal">
+            <div class="project-overlay">
+              <a href="#portfolio" class="overlay-btn view-details" data-project="5"><i class="fa-solid fa-eye"></i> View Details</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-category">Web Development</span>
+            <h3>E-Commerce Web Application</h3>
+            <p>Modern online store platform featuring product search, category filtering, cart management, and fully responsive layouts.</p>
+            <div class="tag-container">
+              <span class="tag">React</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">HTML5/CSS3</span>
+            </div>
+            <div class="card-action-links">
+              <a href="#portfolio" class="card-btn view-details" data-project="5"><i class="fa-solid fa-info-circle"></i> Details</a>
+              <a href="https://github.com" target="_blank" class="card-btn secondary"><i class="fa-brands fa-github"></i> Source Code</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="graphics">
+          <div class="project-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?fit=crop&w=800&q=80" alt="Product Teaser Motion Video">
+            <div class="project-overlay">
+              <a href="#portfolio" class="overlay-btn view-details" data-project="6"><i class="fa-solid fa-eye"></i> View Details</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-category">Video &amp; Graphics</span>
+            <h3>Product Teaser Motion Video</h3>
+            <p>Vibrant promo video featuring kinetic typography, custom particle effects, and high-impact 2D/3D visual animations.</p>
+            <div class="tag-container">
+              <span class="tag">After Effects</span>
+              <span class="tag">Motion Graphics</span>
+            </div>
+            <div class="card-action-links">
+              <a href="#portfolio" class="card-btn view-details" data-project="6"><i class="fa-solid fa-info-circle"></i> Details</a>
+              <a href="https://www.youtube.com/@smtechnicalbd" target="_blank" class="card-btn secondary"><i class="fa-solid fa-play"></i> Watch Video</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="section">
+    <div class="container">
+      <h2 class="section-title">Skills &amp; Technologies</h2>
+      <p class="section-subtitle">Core programming languages, frameworks, and software tools I work with daily.</p>
+      
+      <div class="skills-grid">
+        <div class="skill-card"><i class="fa-brands fa-html5"></i><h4>HTML5</h4></div>
+        <div class="skill-card"><i class="fa-brands fa-css3-alt"></i><h4>CSS3</h4></div>
+        <div class="skill-card"><i class="fa-brands fa-js"></i><h4>JavaScript</h4></div>
+        <div class="skill-card"><i class="fa-brands fa-react"></i><h4>React</h4></div>
+        <div class="skill-card"><i class="fa-solid fa-mobile-screen"></i><h4>Flutter</h4></div>
+        <div class="skill-card"><i class="fa-solid fa-gamepad"></i><h4>C# / Unity</h4></div>
+        <div class="skill-card"><i class="fa-solid fa-wand-magic-sparkles"></i><h4>UI/UX Design</h4></div>
+        <div class="skill-card"><i class="fa-solid fa-video"></i><h4>Premiere Pro</h4></div>
+        <div class="skill-card"><i class="fa-solid fa-layer-group"></i><h4>After Effects</h4></div>
+        <div class="skill-card"><i class="fa-brands fa-github"></i><h4>Git &amp; GitHub</h4></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <p class="section-subtitle">Bridging software architecture with creative visual storytelling.</p>
+      
+      <div class="about-grid">
+        <div class="about-text">
+          <h3>Passionate Software Engineer &amp; Visual Storyteller</h3>
+          <p>
+            Hello! I am <strong>S M Mosabbirul Islam</strong>, a Software Engineering student at <strong>Daffodil International University (DIU)</strong>. I specialize in bridging the gap between clean code architecture and visually engaging digital media.
+          </p>
+          <p>
+            My engineering coursework and hands-on projects allow me to build responsive web applications, mobile apps, and games with clean code, scalability, and UX design principles. Simultaneously, my post-production editing skills bring media projects to life with cinematic precision.
+          </p>
+
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <i class="fa-solid fa-graduation-cap"></i>
+              <div>
+                <h4>B.Sc. in Software Engineering</h4>
+                <p>Daffodil International University (DIU)</p>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <i class="fa-solid fa-laptop-code"></i>
+              <div>
+                <h4>Core Technical Focus</h4>
+                <p>Web Development, Mobile App Dev (Flutter), Game Logic &amp; UI/UX</p>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <i class="fa-solid fa-photo-film"></i>
+              <div>
+                <h4>Media &amp; Content Creation</h4>
+                <p>Video Editing, Sound Engineering &amp; Motion Graphics</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-stats-container">
+          <div class="about-stats">
+            <div class="stat-card">
+              <h3>120+</h3>
+              <p>Completed Projects</p>
+            </div>
+            <div class="stat-card">
+              <h3>95%</h3>
+              <p>Satisfaction Rate</p>
+            </div>
+            <div class="stat-card">
+              <h3>3+</h3>
+              <p>Years Experience</p>
+            </div>
+          </div>
+
+          <div class="about-quote-box">
+            <p><i class="fa-solid fa-quote-left"></i> "Empowering ideas by engineering intuitive code and crafting compelling visual content."</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="contact-container">
+        <div class="contact-info">
+          <h3>Get In Touch</h3>
+          <p>Have an upcoming project, collaboration, or university inquiry? Drop a message or connect through social media.</p>
+          
+          <div class="contact-detail">
+            <i class="fa-solid fa-envelope"></i>
+            <div>
+              <span>Email Me</span>
+              <p><a href="mailto:smmosabnirulislamswe@gmail.com">smmosabnirulislamswe@gmail.com</a></p>
+            </div>
+          </div>
+          
+          <div class="contact-detail">
+            <i class="fa-solid fa-phone"></i>
+            <div>
+              <span>Call / WhatsApp</span>
+              <p><a href="tel:+8801738567330">+8801738567330</a></p>
+            </div>
+          </div>
+
+          <div class="social-links-container">
+            <h4>Follow / Connect With Me</h4>
+            <div class="social-icons">
+              <a href="https://www.facebook.com/smmosabbirulislam.fb" target="_blank" title="Facebook Profile">
+                <i class="fa-brands fa-facebook-f"></i>
+              </a>
+              <a href="https://www.facebook.com/smtechnicalbd/" target="_blank" title="Facebook Page">
+                <i class="fa-solid fa-flag"></i>
+              </a>
+              <a href="https://www.instagram.com/mosabbirul_islam/" target="_blank" title="Instagram">
+                <i class="fa-brands fa-instagram"></i>
+              </a>
+              <a href="https://x.com/SMMosabbirul" target="_blank" title="Twitter / X">
+                <i class="fa-brands fa-x-twitter"></i>
+              </a>
+              <a href="https://www.youtube.com/@smtechnicalbd" target="_blank" title="YouTube Channel">
+                <i class="fa-brands fa-youtube"></i>
+              </a>
+              <a href="#" target="_blank" title="LinkedIn Profile">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+              <a href="#" target="_blank" title="GitHub Profile">
+                <i class="fa-brands fa-github"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form">
+          <form id="portfolio-form">
+            <div class="form-group">
+              <input type="text" id="name" placeholder="Your Name" required>
+            </div>
+            <div class="form-group">
+              <input type="email" id="email" placeholder="Your Email Address" required>
+            </div>
+            <div class="form-group">
+              <input type="text" id="subject" placeholder="Subject / Inquiry Topic" required>
+            </div>
+            <div class="form-group">
+              <textarea id="message" rows="4" placeholder="Your Message" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%;"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 S M Mosabbirul Islam. All Rights Reserved | Software Engineering Student at DIU</p>
+    </div>
+  </footer>
+
+  <div id="project-modal" class="modal">
+    <div class="modal-content">
+      <span class="close-modal">&times;</span>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
